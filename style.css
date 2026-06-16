@@ -1,0 +1,206 @@
+/* Style for the whole body of the webpage to set default font and background */
+body {
+    font-family: Arial;
+    background-color: white;
+    color: black;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Style for the main header at the very top of the page */
+.header {
+    text-align: center;
+    padding: 20px;
+    margin: 0px;
+}
+
+/* Style for the main heading inside the header */
+.header h1 {
+    color: navy;
+    font-size: 36px;
+    margin: 0px;
+}
+
+/* Style for the navigation bar container */
+.navigation {
+    background-color: navy;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Style for links inside the navigation bar */
+.navigation a {
+    color: white;
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    font-size: 18px;
+}
+
+/* Style for the hero section wrapper */
+.hero-section {
+    text-align: center;
+    padding: 40px;
+    border: 1px solid black;
+    margin: 20px;
+}
+
+/* Style for the hero section heading */
+.hero-section h2 {
+    color: navy;
+    font-size: 28px;
+    margin: 10px;
+}
+
+/* Style for the tagline paragraph in the hero section */
+.hero-section p {
+    font-size: 16px;
+    margin: 15px;
+}
+
+/* Style for the placeholder hero image */
+.hero-image {
+    width: 600px;
+    height: 300px;
+    display: block;
+    margin: 20px auto;
+    border: 1px solid black;
+}
+
+/* Style for the CTA and Order buttons */
+.button {
+    background-color: navy;
+    color: white;
+    padding: 12px;
+    margin: 10px;
+    display: inline-block;
+    font-size: 16px;
+    border: 1px solid navy;
+}
+
+/* Style for the How It Works section container */
+.how-it-works-section {
+    padding: 40px;
+    text-align: center;
+    border: 1px solid black;
+    margin: 20px;
+}
+
+/* Style for headings inside sections */
+.how-it-works-section h2 {
+    color: navy;
+    font-size: 26px;
+    margin: 10px;
+}
+
+/* Container to align step cards side-by-side */
+.step-container {
+    text-align: center;
+    margin: 20px;
+}
+
+/* Style for each individual step card */
+.step-card {
+    display: inline-block;
+    width: 240px;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid navy;
+    text-align: center;
+}
+
+/* Style for headings inside step cards */
+.step-card h3 {
+    color: navy;
+    font-size: 20px;
+    margin: 10px;
+}
+
+/* Style for the Prints section wrapper */
+.prints-section {
+    padding: 40px;
+    text-align: center;
+    border: 1px solid black;
+    margin: 20px;
+}
+
+/* Style for the main Prints section heading */
+.prints-section h2 {
+    color: navy;
+    font-size: 26px;
+    margin: 10px;
+}
+
+/* Container to align product cards side-by-side */
+.product-container {
+    text-align: center;
+    margin: 20px;
+}
+
+/* Style for each individual product card */
+.product-card {
+    display: inline-block;
+    width: 200px;
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid navy;
+    text-align: center;
+}
+
+/* Style for the t-shirt images in the cards */
+.product-image {
+    width: 160px;
+    height: 180px;
+    display: block;
+    margin: 10px auto;
+    border: 1px solid black;
+}
+
+/* Style for headings inside product cards */
+.product-card h3 {
+    color: navy;
+    font-size: 18px;
+    margin: 10px;
+}
+
+/* Style for the price text under the product */
+.price {
+    font-size: 16px;
+    margin: 10px;
+}
+
+/* Style for the Contact Us section wrapper */
+.contact-section {
+    padding: 40px;
+    text-align: center;
+    border: 1px solid black;
+    margin: 20px;
+}
+
+/* Style for the main Contact section heading */
+.contact-section h2 {
+    color: navy;
+    font-size: 26px;
+    margin: 10px;
+}
+
+/* Style for paragraphs inside the contact section */
+.contact-section p {
+    font-size: 16px;
+    margin: 10px;
+}
+
+/* Style for the footer at the bottom of the page */
+.footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 0px;
+}
+
+/* Style for paragraph inside the footer */
+.footer p {
+    font-size: 14px;
+    margin: 0px;
+}
